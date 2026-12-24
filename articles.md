@@ -91,7 +91,7 @@ numismatic achievements.
 
 ### Published Research
 
-*One-Ounce Silver — Brilliant Uncirculated & Proof*
+*1ozSilver — Brilliant Uncirculated & Proof*
 
 1. [Aztec Collection](https://mexicannumismatics.com/history/nclt/pre-columbian/aztec-1-oz)
 2. [Central Veracruz Collection](https://mexicannumismatics.com/history/nclt/pre-columbian/central-veracruz-1-oz)
