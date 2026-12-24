@@ -25,7 +25,7 @@ Long-form essays and research commentary related to:
 
 ### NGC vs. PCGS: A Population-Based Analysis of Grading Stringency
 
-A population-based study comparing grading behavior for 1-ounce Silver Libertads from 1982–2025.
+A population-based study comparing grading behavior for 1 ounce Silver Libertads from 1982–2025.
 
 - 📄 [Research Paper (Word)](/research/NGC_PCGS_Libertad_Stringency_Full_Paper.docx)
 - 📊 [Supporting Spreadsheet](/research/grading_stringency_2026-06-07.xlsx)
@@ -91,7 +91,7 @@ numismatic achievements.
 
 ### Published Research
 
-*1ozSilver — Brilliant Uncirculated & Proof*
+*1oz Silver - Brilliant Uncirculated & Proof*
 
 1. [Aztec Collection](https://mexicannumismatics.com/history/nclt/pre-columbian/aztec-1-oz)
 2. [Central Veracruz Collection](https://mexicannumismatics.com/history/nclt/pre-columbian/central-veracruz-1-oz)
